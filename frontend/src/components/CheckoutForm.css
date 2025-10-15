@@ -1,0 +1,43 @@
+.checkout-form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.payment-message {
+  color: #e74c3c;
+  background-color: #fee;
+  padding: 12px;
+  border-radius: 4px;
+  border: 1px solid #fcc;
+  text-align: center;
+}
+
+.payment-button {
+  padding: 15px;
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+.payment-notice {
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .checkout-form-container {
+    padding: 20px;
+  }
+}
+
